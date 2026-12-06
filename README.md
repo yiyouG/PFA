@@ -1,7 +1,6 @@
 # Prompt, Filter, and Adapt: Observation Expansion for Underwater Fine-Grained Long-Tailed Recognition
 
 **Official implementation · AAAI 2027**  
-[简体中文](README_zh-CN.md)
 
 Yiyou Gao¹, Weihao Bo¹, Yanpeng Sun², Zeren Sun¹, Yazhou Yao¹, Zechao Li¹  
 ¹ Nanjing University of Science and Technology · ² Singapore University of Technology and Design
@@ -33,8 +32,8 @@ pip install -r requirements.txt
 ## Datasets
 
 
-- **AQU20 (AQUA20):** [official dataset](https://huggingface.co/datasets/taufiktrf/AQUA20). Fuad, Ahmed, and Ivan, “AQUA20: A Benchmark Dataset for Underwater Species Classification under Challenging Conditions,” *Arabian Journal for Science and Engineering*, 2026. [DOI](https://doi.org/10.1007/s13369-026-11231-z).
-- **WildFish:** [official repository and download information](https://github.com/PeiqinZhuang/WildFish). Zhuang, Wang, and Qiao, “WildFish: A Large Benchmark for Fish Recognition in the Wild,” *ACM Multimedia*, 2018. [DOI](https://doi.org/10.1145/3240508.3240616).
+- **AQU20:** [Official Dataset](https://huggingface.co/datasets/taufiktrf/AQUA20). Fuad, Ahmed, and Ivan, “AQUA20: A Benchmark Dataset for Underwater Species Classification under Challenging Conditions,” *Arabian Journal for Science and Engineering*, 2026. [DOI](https://doi.org/10.1007/s13369-026-11231-z).
+- **WildFish:** [Official Repository](https://github.com/PeiqinZhuang/WildFish). Zhuang, Wang, and Qiao, “WildFish: A Large Benchmark for Fish Recognition in the Wild,” *ACM Multimedia*, 2018. [DOI](https://doi.org/10.1145/3240508.3240616).
 
 
 ## Usage
