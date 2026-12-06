@@ -1,0 +1,15 @@
+# Dependency ranges inherited from the supplied repository; not a tested lockfile.
+# Install compatible PyTorch and torchvision builds for your platform and CUDA runtime.
+numpy>=1.23
+Pillow>=9
+tqdm>=4.64
+opencv-python>=4.7
+torch>=2.0
+torchvision>=0.15
+
+# Retained from the supplied environment pending confirmation of optional workflows.
+# No direct imports of these packages were found in the included Python sources.
+pandas>=1.5
+matplotlib>=3.5
+scikit-learn>=1.2
+transformers>=4.30
